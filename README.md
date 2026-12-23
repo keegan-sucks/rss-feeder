@@ -1,27 +1,16 @@
 # RSS-Feeder
 
-A native RSS and Atom reader for the Omarchy bar, with OPML import/export, categories, unread tracking, search, and configurable retention.
+Read RSS 2.0 and Atom 1.0 feeds over HTTPS from the Omarchy bar. The bar shows the unread count. Open the reader to search titles, snippets, sources and categories.
 
 ![RSS-Feeder preview](preview.png)
 
----
+## Using the reader
 
-## Features
-
-- **RSS & Atom Support**: Fetches RSS 2.0 and Atom 1.0 feeds over secure HTTPS.
-- **Omarchy Bar Integration**: Seamless desktop bar widget with clean unread status and quick popup launcher.
-- **Category Drawer**: Group subscriptions into folders and filter articles instantly by category.
-- **Category Selection & Creation**: Choose existing categories with alphabetical sorting or create new categories inline when adding feeds — or edit/assign a category on any existing feed straight from the subscription list.
-- **YouTube Shorts Filtering**: Automatically hides YouTube Shorts from YouTube feeds (detected out-of-band and cached per video), so your reader shows only full-length uploads. Toggle in Settings.
-- **Search & Filtering**: Live instantaneous search across article titles, snippets, feed sources, and categories.
-- **Unread Tracking**: Mark articles as read/unread manually or automatically upon opening; filter to unread-only articles anytime.
-- **OPML Import & Export**: Full OPML 2.0 file import and export with folder preservation via native desktop file choosers.
-- **Configurable Retention**: Automatically prunes stale articles from local cache based on custom retention days (1–3650 days).
-- **Keyboard Navigation**: Fast vim-friendly navigation for browsing, searching, refreshing, and toggling categories.
-- **Subscription Management**: Add feeds with autodiscovery, rename titles, enable/disable feeds, or delete feeds with one click.
-- **Persistent State**: Read status and cached articles persist across desktop reboots and shell reloads.
-
----
+- Add a feed by URL with autodiscovery, or import an OPML 2.0 file. OPML imports and exports preserve folders.
+- Choose a category or create one while adding a feed. In the subscription list you can change categories, rename, disable or remove feeds.
+- Mark items as read when you open them or do it manually. Filter the list to show unread items. Vim-style shortcuts cover browsing, search, refresh and categories.
+- To hide YouTube Shorts, turn on the filter in Settings. The reader caches the result for each video.
+- Set how long to keep articles in the local cache, from 1 to 3,650 days. Cached articles and read status survive restarts and shell reloads.
 
 ## Screenshots
 
@@ -195,4 +184,3 @@ RSS-Reeder was itself inspired by [rafaelvzago/omarchy-rss-plugin](https://githu
 ## License & Acknowledgements
 
 RSS-Feeder is licensed under the [MIT License](LICENSE).
-
